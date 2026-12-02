@@ -1,0 +1,2396 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02",
+  "coverageThrough": "2026-12-01",
+  "dataStatus": "draft",
+  "units": [
+    {
+      "id": "illumination",
+      "name": "イルミネーションスターズ",
+      "short": "イルミネ",
+      "color": "#b78b14"
+    },
+    {
+      "id": "antica",
+      "name": "アンティーカ",
+      "short": "アンティーカ",
+      "color": "#8551a9"
+    },
+    {
+      "id": "houkago",
+      "name": "放課後クライマックスガールズ",
+      "short": "放クラ",
+      "color": "#cb671d"
+    },
+    {
+      "id": "alstroemeria",
+      "name": "アルストロメリア",
+      "short": "アルスト",
+      "color": "#c65587"
+    },
+    {
+      "id": "straylight",
+      "name": "ストレイライト",
+      "short": "ストレイ",
+      "color": "#cf444e"
+    },
+    {
+      "id": "noctchill",
+      "name": "ノクチル",
+      "short": "ノクチル",
+      "color": "#397bbd"
+    },
+    {
+      "id": "shhis",
+      "name": "シーズ",
+      "short": "シーズ",
+      "color": "#208b79"
+    },
+    {
+      "id": "cometik",
+      "name": "コメティック",
+      "short": "コメティック",
+      "color": "#747985"
+    }
+  ],
+  "commus": [
+    {
+      "id": "commu-20180424-01",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180426-01",
+      "releaseDate": "2018-04-26",
+      "title": "Light up the illumination",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180504-01",
+      "releaseDate": "2018-05-04",
+      "title": "廻る歯車、運命の瞬間",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180531-01",
+      "releaseDate": "2018-05-31",
+      "title": "五色爆発！合宿クライマックス！",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180630-01",
+      "releaseDate": "2018-06-30",
+      "title": "満開、アルストロメリア流幸福論─つなぐ・まごころ・みっつ─",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180731-01",
+      "releaseDate": "2018-07-31",
+      "title": "夏は短し海でしょ！乙女たち～お待ち遠サマ★ごちそうSUMMER!!～",
+      "units": [
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20180930-01",
+      "releaseDate": "2018-09-30",
+      "title": "真夜中発、ハロウィンワールドの旅人",
+      "units": [
+        "illumination",
+        "antica"
+      ],
+      "type": "halloween",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20181214-01",
+      "releaseDate": "2018-12-14",
+      "title": "オペレーション・サンタ！～包囲せよ２８３プロ～",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190101-01",
+      "releaseDate": "2019-01-01",
+      "title": "新春！２８３式かるた大全",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190131-01",
+      "releaseDate": "2019-01-31",
+      "title": "Catch the shiny tail",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190228-01",
+      "releaseDate": "2019-02-28",
+      "title": "MAGIA L'Antica ～アンティーカの5つの魔法～",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190322-01",
+      "releaseDate": "2019-03-22",
+      "title": "PiCNiC BASKET!",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190401-01",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190401-02",
+      "releaseDate": "2019-04-01",
+      "title": "W.I.N.G.編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190429-01",
+      "releaseDate": "2019-04-29",
+      "title": "完録、クエストロメリア！～サイコロ編～",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190531-01",
+      "releaseDate": "2019-05-31",
+      "title": "轟！-とどろき- 紅蘭偉魔空珠†番外地",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190630-01",
+      "releaseDate": "2019-06-30",
+      "title": "Straylight.run()",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190731-01",
+      "releaseDate": "2019-07-31",
+      "title": "サマー・ミーツ・ワンダーランド",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190831-01",
+      "releaseDate": "2019-08-31",
+      "title": "十五夜「おもちをつこう」",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190910-01",
+      "releaseDate": "2019-09-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20190930-01",
+      "releaseDate": "2019-09-30",
+      "title": "ミルキィウェイ61-世界と世界がまじわる夜に-",
+      "units": [
+        "houkago",
+        "alstroemeria"
+      ],
+      "type": "halloween",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20191024-01",
+      "releaseDate": "2019-10-24",
+      "title": "283プロダクションー某月某日、面談ー",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "関連ユニット未分類。"
+    },
+    {
+      "id": "commu-20191031-01",
+      "releaseDate": "2019-10-31",
+      "title": "Star n dew by me",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20191213-01",
+      "releaseDate": "2019-12-13",
+      "title": "きよしこの夜、プレゼン・フォー・ユー！～お客様の中にサンタはいらっしゃいますかSP～",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20200101-01",
+      "releaseDate": "2020-01-01",
+      "title": "［MAKING］スノー・マジック！",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight"
+      ],
+      "type": "cross_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1211527585995247617",
+      "announcementDate": "2019-12-30",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200131-01",
+      "releaseDate": "2020-01-31",
+      "title": "階段の先の君へ",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1222036834236022785",
+      "announcementDate": "2020-01-28",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200229-01",
+      "releaseDate": "2020-02-29",
+      "title": "薄桃色にこんがらがって",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1232546082103681024",
+      "announcementDate": "2020-02-26",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200401-01",
+      "releaseDate": "2020-04-01",
+      "title": "WorldEnd:BreakDown",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1244142241981104128",
+      "announcementDate": "2020-03-29",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200403-01",
+      "releaseDate": "2020-04-03",
+      "title": "W.I.N.G.編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20200430-01",
+      "releaseDate": "2020-04-30",
+      "title": "ストーリー・ストーリー",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1254651741989040128",
+      "announcementDate": "2020-04-27",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200513-01",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "illumination",
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20200531-01",
+      "releaseDate": "2020-05-31",
+      "title": "くもりガラスの銀曜日",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1265930814644080641",
+      "announcementDate": "2020-05-28",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200610-01",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "antica",
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20200630-01",
+      "releaseDate": "2020-06-30",
+      "title": "天塵",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1276757401715314688",
+      "announcementDate": "2020-06-27",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200710-01",
+      "releaseDate": "2020-07-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20200731-01",
+      "releaseDate": "2020-07-31",
+      "title": "アジェンダ２８３",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill"
+      ],
+      "type": "cross_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1287991425829756928",
+      "announcementDate": "2020-07-28",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200831-01",
+      "releaseDate": "2020-08-31",
+      "title": "many screens",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1298138034446139392",
+      "announcementDate": "2020-08-25",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20200930-01",
+      "releaseDate": "2020-09-30",
+      "title": "ゴシップ・キャンディ！-魔法の本とおかしな食べ物-",
+      "units": [
+        "straylight",
+        "noctchill"
+      ],
+      "type": "halloween",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1310097085585190915",
+      "announcementDate": "2020-09-27",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20201031-01",
+      "releaseDate": "2020-10-31",
+      "title": "流れ星が消えるまでのジャーニー",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1321330858519769088",
+      "announcementDate": "2020-10-28",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20201110-01",
+      "releaseDate": "2020-11-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20201211-01",
+      "releaseDate": "2020-12-11",
+      "title": "明るい部屋",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill"
+      ],
+      "type": "cross_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1336189011870748673",
+      "announcementDate": "2020-12-08",
+      "evidenceUrl": "https://brilliant.avalon-studio.work/info/event2020.html",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。"
+    },
+    {
+      "id": "commu-20210101-01",
+      "releaseDate": "2021-01-01",
+      "title": "海へ出るつもりじゃなかったし",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210131-01",
+      "releaseDate": "2021-01-31",
+      "title": "The Straylight",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210228-01",
+      "releaseDate": "2021-02-28",
+      "title": "見て見ぬふりをすくって",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210401-01",
+      "releaseDate": "2021-04-01",
+      "title": "青のReflection",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210408-01",
+      "releaseDate": "2021-04-08",
+      "title": "W.I.N.G.編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210420-01",
+      "releaseDate": "2021-04-20",
+      "title": "G.R.A.D.編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210430-01",
+      "releaseDate": "2021-04-30",
+      "title": "ミッション・コンプリート！",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210510-01",
+      "releaseDate": "2021-05-10",
+      "title": "Landing Point編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210531-01",
+      "releaseDate": "2021-05-31",
+      "title": "アンカーボルトソング",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210611-01",
+      "releaseDate": "2021-06-11",
+      "title": "Landing Point編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210630-01",
+      "releaseDate": "2021-06-30",
+      "title": "OO-ct. ──ノー・カラット",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210710-01",
+      "releaseDate": "2021-07-10",
+      "title": "Landing Point編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210731-01",
+      "releaseDate": "2021-07-31",
+      "title": "アイムベリーベリーソーリー",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "shhis"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210810-01",
+      "releaseDate": "2021-08-10",
+      "title": "Landing Point編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210831-01",
+      "releaseDate": "2021-08-31",
+      "title": "さざなみはいつも凡庸な音がする",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210910-01",
+      "releaseDate": "2021-09-10",
+      "title": "Landing Point編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20210930-01",
+      "releaseDate": "2021-09-30",
+      "title": "密着！ ハロウィンワールド24時",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill",
+        "shhis"
+      ],
+      "type": "halloween",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20211031-01",
+      "releaseDate": "2021-10-31",
+      "title": "Run 4 ？？？",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20211110-01",
+      "releaseDate": "2021-11-10",
+      "title": "Landing Point編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20211130-01",
+      "releaseDate": "2021-11-30",
+      "title": "ファン感謝祭編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20211210-01",
+      "releaseDate": "2021-12-10",
+      "title": "感光注意報",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220101-01",
+      "releaseDate": "2022-01-01",
+      "title": "#２８３をひろげよう",
+      "units": [
+        "illumination",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220131-01",
+      "releaseDate": "2022-01-31",
+      "title": "はこぶものたち",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220228-01",
+      "releaseDate": "2022-02-28",
+      "title": "アフター・スクール・タイム",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220401-01",
+      "releaseDate": "2022-04-01",
+      "title": "YOUR／MY Love letter",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220430-01",
+      "releaseDate": "2022-04-30",
+      "title": "モノラル・ダイアローグス",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220531-01",
+      "releaseDate": "2022-05-31",
+      "title": "天檻",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220630-01",
+      "releaseDate": "2022-06-30",
+      "title": "if(!Straylight)",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220731-01",
+      "releaseDate": "2022-07-31",
+      "title": "ロング・ログ・エンドロール",
+      "units": [
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220810-01",
+      "releaseDate": "2022-08-10",
+      "title": "S.T.E.P.編（摩美々）",
+      "units": [
+        "antica"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220831-01",
+      "releaseDate": "2022-08-31",
+      "title": "For Your Eyes Only",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220909-01",
+      "releaseDate": "2022-09-09",
+      "title": "S.T.E.P.編（灯織）",
+      "units": [
+        "illumination"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20220930-01",
+      "releaseDate": "2022-09-30",
+      "title": "かいぶつのうた",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20221011-01",
+      "releaseDate": "2022-10-11",
+      "title": "S.T.E.P.編（あさひ）",
+      "units": [
+        "straylight"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20221031-01",
+      "releaseDate": "2022-10-31",
+      "title": "夢色ストライド、どこまでも",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20221110-01",
+      "releaseDate": "2022-11-10",
+      "title": "S.T.E.P.編（愛依）",
+      "units": [
+        "straylight"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20221130-01",
+      "releaseDate": "2022-11-30",
+      "title": "G.R.A.D.編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20221209-01",
+      "releaseDate": "2022-12-09",
+      "title": "線たちの12月",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "noctchill",
+        "shhis",
+        "cometik"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "コメティック欄は結成前の斑鳩ルカとの関連として仮分類。"
+    },
+    {
+      "id": "commu-20221220-01",
+      "releaseDate": "2022-12-20",
+      "title": "S.T.E.P.編（甘奈・甜花）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230101-01",
+      "releaseDate": "2023-01-01",
+      "title": "私たちのためのフレーズ",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230120-01",
+      "releaseDate": "2023-01-20",
+      "title": "S.T.E.P.編（結華）",
+      "units": [
+        "antica"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230131-01",
+      "releaseDate": "2023-01-31",
+      "title": "VS.",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230210-01",
+      "releaseDate": "2023-02-10",
+      "title": "S.T.E.P.編（千雪）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230228-01",
+      "releaseDate": "2023-02-28",
+      "title": "セヴン＃ス",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230310-01",
+      "releaseDate": "2023-03-10",
+      "title": "S.T.E.P.編（果穂）",
+      "units": [
+        "houkago"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230321-01",
+      "releaseDate": "2023-03-21",
+      "title": "ジ・エピソード（～4月1日）",
+      "units": [
+        "shhis",
+        "cometik"
+      ],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230402-01",
+      "releaseDate": "2023-04-02",
+      "title": "ワールプールフールガールズ",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230402-02",
+      "releaseDate": "2023-04-02",
+      "title": "W.I.N.G.編（ルカ）",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230421-01",
+      "releaseDate": "2023-04-21",
+      "title": "S.T.E.P.編（恋鐘）",
+      "units": [
+        "antica"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230430-01",
+      "releaseDate": "2023-04-30",
+      "title": "ヒカリと夜の音楽、またはクロノスタシス",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230522-01",
+      "releaseDate": "2023-05-22",
+      "title": "S.T.E.P.編（咲耶）",
+      "units": [
+        "antica"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230531-01",
+      "releaseDate": "2023-05-31",
+      "title": "月が焦がれる太陽／月",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230620-01",
+      "releaseDate": "2023-06-20",
+      "title": "S.T.E.P.編（樹里）",
+      "units": [
+        "houkago"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230630-01",
+      "releaseDate": "2023-06-30",
+      "title": "綺羅星ルックバック",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230710-01",
+      "releaseDate": "2023-07-10",
+      "title": "Belles of three.Stray match",
+      "units": [
+        "straylight"
+      ],
+      "type": "collab",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230809-01",
+      "releaseDate": "2023-08-09",
+      "title": "Landing Point編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230821-01",
+      "releaseDate": "2023-08-21",
+      "title": "バイ・スパイラル",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "cometik"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230831-01",
+      "releaseDate": "2023-08-31",
+      "title": "好きの満ち欠け",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230911-01",
+      "releaseDate": "2023-09-11",
+      "title": "S.T.E.P.編（透・円香）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20230930-01",
+      "releaseDate": "2023-09-30",
+      "title": "not enough",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20231019-01",
+      "releaseDate": "2023-10-19",
+      "title": "S.T.E.P.編（冬優子）",
+      "units": [
+        "straylight"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20231030-01",
+      "releaseDate": "2023-10-30",
+      "title": "Wintermute,dawn",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20231113-01",
+      "releaseDate": "2023-11-13",
+      "title": "S.T.E.P.編（真乃）",
+      "units": [
+        "illumination"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20231211-01",
+      "releaseDate": "2023-12-11",
+      "title": "W.I.N.G.編（羽那・はるき）",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20231211-02",
+      "releaseDate": "2023-12-11",
+      "title": "ロード・トゥ・ハッピーホリデー！",
+      "units": [
+        "antica",
+        "houkago",
+        "noctchill",
+        "cometik"
+      ],
+      "type": "cross_event",
+      "verification": "archived_announcement",
+      "officialUrl": "https://x.com/imassc_official/status/1733003724820193675",
+      "announcementDate": "2023-12-08",
+      "evidenceUrl": "https://gameo.jp/imassc/124111",
+      "notes": "公式X開催予告の掲載ページで日付照合。元投稿の直接取得は未確認。 旧年表の12月13日から修正。"
+    },
+    {
+      "id": "commu-20240101-01",
+      "releaseDate": "2024-01-01",
+      "title": "no/ode",
+      "units": [
+        "cometik"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240122-01",
+      "releaseDate": "2024-01-22",
+      "title": "S.T.E.P.編（雛菜）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240130-01",
+      "releaseDate": "2024-01-30",
+      "title": "いきどまりの自由",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240219-01",
+      "releaseDate": "2024-02-19",
+      "title": "S.T.E.P.編（小糸）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240228-01",
+      "releaseDate": "2024-02-28",
+      "title": "タイム・オブ・グッバイズ",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240402-01",
+      "releaseDate": "2024-04-02",
+      "title": "Stay just the way you are",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240424-01",
+      "releaseDate": "2024-04-24",
+      "title": "ファン感謝祭編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240429-01",
+      "releaseDate": "2024-04-29",
+      "title": "絆光記",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240521-01",
+      "releaseDate": "2024-05-21",
+      "title": "S.T.E.P.編（凛世）",
+      "units": [
+        "houkago"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240530-01",
+      "releaseDate": "2024-05-30",
+      "title": "THE (CoMETIK) EPISODE",
+      "units": [
+        "cometik"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240619-01",
+      "releaseDate": "2024-06-19",
+      "title": "S.T.E.P.編（霧子）",
+      "units": [
+        "antica"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240629-01",
+      "releaseDate": "2024-06-29",
+      "title": "それはとても青く。",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240709-01",
+      "releaseDate": "2024-07-09",
+      "title": "S.T.E.P.編（夏葉）",
+      "units": [
+        "houkago"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240807-01",
+      "releaseDate": "2024-08-07",
+      "title": "Actors",
+      "units": [
+        "houkago"
+      ],
+      "type": "collab",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240830-01",
+      "releaseDate": "2024-08-30",
+      "title": "【配信！】おはこんばんストロメリア！",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20240929-01",
+      "releaseDate": "2024-09-29",
+      "title": "夢のあと、さき",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241009-01",
+      "releaseDate": "2024-10-09",
+      "title": "S.T.E.P.編（智代子）",
+      "units": [
+        "houkago"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241009-02",
+      "releaseDate": "2024-10-09",
+      "title": "G.R.A.D.編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241031-01",
+      "releaseDate": "2024-10-31",
+      "title": "794.62MHz",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241108-01",
+      "releaseDate": "2024-11-08",
+      "title": "S.T.E.P.編（めぐる）",
+      "units": [
+        "illumination"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241211-01",
+      "releaseDate": "2024-12-11",
+      "title": "S.T.E.P.編（にちか）",
+      "units": [
+        "shhis"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20241211-02",
+      "releaseDate": "2024-12-11",
+      "title": "冬が灯る先",
+      "units": [
+        "illumination",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill",
+        "shhis",
+        "cometik"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250101-01",
+      "releaseDate": "2025-01-01",
+      "title": "くつろぎクライマックスガールズ",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250109-01",
+      "releaseDate": "2025-01-09",
+      "title": "S.T.E.P.編（美琴）",
+      "units": [
+        "shhis"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250130-01",
+      "releaseDate": "2025-01-30",
+      "title": "En Route",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250207-01",
+      "releaseDate": "2025-02-07",
+      "title": "Landing Point編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250228-01",
+      "releaseDate": "2025-02-28",
+      "title": "とまりかぜの春たちは",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "straylight",
+        "noctchill",
+        "shhis"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250402-01",
+      "releaseDate": "2025-04-02",
+      "title": "コースティクス・ノクチルカ",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250410-01",
+      "releaseDate": "2025-04-10",
+      "title": "S.T.E.P.編（ルカ）",
+      "units": [
+        "cometik"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250429-01",
+      "releaseDate": "2025-04-29",
+      "title": "Eyes to SHHis",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250509-01",
+      "releaseDate": "2025-05-09",
+      "title": "S.T.E.P.編（羽那・はるき）",
+      "units": [
+        "cometik"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250530-01",
+      "releaseDate": "2025-05-30",
+      "title": "よっつのものがたり",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20250617-01",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "antica",
+        "shhis"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+    },
+    {
+      "id": "commu-20250708-01",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "houkago",
+        "straylight"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+    },
+    {
+      "id": "commu-20250808-01",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
+        "alstroemeria",
+        "cometik"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+    },
+    {
+      "id": "commu-20250919-01",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "illumination",
+        "noctchill"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+    },
+    {
+      "id": "commu-20251030-01",
+      "releaseDate": "2025-10-30",
+      "title": "ちいさな星にスポットライトを",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20251217-01",
+      "releaseDate": "2025-12-17",
+      "title": "結実、の先に",
+      "units": [
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill",
+        "shhis",
+        "cometik"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260101-01",
+      "releaseDate": "2026-01-01",
+      "title": "終わる魔法、積み重ねた昨日",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260130-01",
+      "releaseDate": "2026-01-30",
+      "title": "CoMETIK：In Focus",
+      "units": [
+        "cometik"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260227-01",
+      "releaseDate": "2026-02-27",
+      "title": "Same or Not the same？",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260402-01",
+      "releaseDate": "2026-04-02",
+      "title": "sand song",
+      "units": [
+        "houkago"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260429-01",
+      "releaseDate": "2026-04-29",
+      "title": "しんぐる！",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260530-01",
+      "releaseDate": "2026-05-30",
+      "title": "同じで違う屋根のした",
+      "units": [
+        "illumination"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260629-01",
+      "releaseDate": "2026-06-29",
+      "title": "iの栖",
+      "units": [
+        "illumination",
+        "antica",
+        "houkago",
+        "alstroemeria",
+        "straylight",
+        "noctchill"
+      ],
+      "type": "cross_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260730-01",
+      "releaseDate": "2026-07-30",
+      "title": "with open()",
+      "units": [
+        "straylight"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260828-01",
+      "releaseDate": "2026-08-28",
+      "title": "いつか風が止むその日まで",
+      "units": [
+        "noctchill"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260828-02",
+      "releaseDate": "2026-08-28",
+      "title": "283ステージ A.X.E.8.編（モノローグ①）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260907-01",
+      "releaseDate": "2026-09-07",
+      "title": "283ステージ A.X.E.8.編（モノローグ②）",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260929-01",
+      "releaseDate": "2026-09-29",
+      "title": "もしも、アンティーカじゃなかったら",
+      "units": [
+        "antica"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20260929-02",
+      "releaseDate": "2026-09-29",
+      "title": "283ステージ A.X.E.8.編（モノローグ③）",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20261030-01",
+      "releaseDate": "2026-10-30",
+      "title": "果てにふれるのなら",
+      "units": [
+        "shhis"
+      ],
+      "type": "unit_event",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20261030-02",
+      "releaseDate": "2026-10-30",
+      "title": "283ステージ A.X.E.8.編（モノローグ④）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    },
+    {
+      "id": "commu-20261127-01",
+      "releaseDate": "2026-11-27",
+      "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": ""
+    }
+  ]
+}
