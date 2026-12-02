@@ -38,3 +38,28 @@
 .member-all[aria-pressed=true]{background:color-mix(in srgb,var(--unit) 15%,var(--surface));border-color:var(--unit)}
 .member-all[aria-pressed=true]::before{content:'✓ ';color:var(--unit)}
 @media(max-width:700px){.member-all{width:auto;min-height:44px;min-width:85px;padding:6px 9px;margin-bottom:5px;display:inline-block}}
+
+/* v0.26: separate the expanded idol selector from the unit selector. */
+#members:not(:empty){
+  margin:16px 0 14px;
+  padding:12px;
+  border-top:2px solid var(--line);
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-left:1px solid var(--line);
+  border-radius:8px;
+  background:var(--bg);
+}
+#members:not(:empty)::before{
+  content:'アイドルを選択';
+  display:block;
+  margin:0 0 10px;
+  font-size:13px;
+  font-weight:700;
+  color:var(--text);
+}
+#members .member-group:last-child{margin-bottom:0}
+@media(max-width:700px){
+  #members:not(:empty){margin:12px 0 10px;padding:8px}
+  #members:not(:empty)::before{margin-bottom:8px;font-size:12px}
+}
