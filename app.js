@@ -121,6 +121,7 @@ function cardWikiUrl(e){
  return 'https://wikiwiki.jp/shinycolors/'+encodeURIComponent('【'+title+'】'+e.idol);
 }
 function appendDetailLink(body,label,url){const a=safeLink(label,url);if(a){const p=el('p');p.append(a);body.append(p);}}
+function isWikiTimelineUrl(value){try{const u=new URL(value);return u.hostname==='wikiwiki.jp'&&decodeURIComponent(u.pathname).replace(/\/$/,'')==='/shinycolors/コミュ実装順';}catch{return false;}}
 function detail(e){
  active=e;$('detail-date').textContent=e.releaseDate.replaceAll('-','/');$('detail-title').textContent=e.title;
  const b=$('detail-body');b.replaceChildren(el('p','',types[e.type]),tags(e));if(e.member)b.append(el('p','',e.member));
@@ -130,14 +131,17 @@ function detail(e){
  }else{
   if(e.announcementDate)b.append(el('p','',`開催予告日：${e.announcementDate}`));
   if(e.notes)b.append(el('p','muted',e.notes));
-  appendDetailLink(b,'参考資料',e.evidenceUrl);
+  if(!e.wikiUrl || !isWikiTimelineUrl(e.evidenceUrl))appendDetailLink(b,'参考資料',e.evidenceUrl);
  }
  appendDetailLink(b,'公式X 元投稿（外部リンク）',e.officialUrl);
  if(!isVerified(e)){
   const q=`from:imassc_official "${e.title.replace(/"/g,'')}"`;
   appendDetailLink(b,'公式Xの投稿を検索','https://x.com/search?q='+encodeURIComponent(q)+'&src=typed_query&f=live');
  }
- if(!isCard(e))appendDetailLink(b,'参考：攻略Wikiのコミュ実装順','https://wikiwiki.jp/shinycolors/コミュ実装順');
+ if(!isCard(e)){
+  if(e.wikiUrl)appendDetailLink(b,'シャニマス攻略Wiki：イベント詳細',e.wikiUrl);
+  else appendDetailLink(b,'参考：攻略Wikiのコミュ実装順','https://wikiwiki.jp/shinycolors/コミュ実装順');
+ }
  $('read-toggle').textContent=read.has(e.id)?'未読に戻す':'既読にする';if(!$('detail').open)$('detail').showModal();
 }
 $('close').onclick=()=>$('detail').close();$('detail').addEventListener('click',e=>{if(e.target===$('detail')){const r=$('detail').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('detail').close();}});$('read-toggle').onclick=()=>{if(active)setRead(active,!read.has(active.id));};
