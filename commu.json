@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "coverageThrough": "2026-12-01",
   "dataStatus": "draft",
   "units": [
@@ -61,13 +61,218 @@
   ],
   "commus": [
     {
-      "id": "commu-20180424-01",
+      "id": "commu-20180424-01:櫻木真乃",
       "releaseDate": "2018-04-24",
       "title": "W.I.N.G.編",
       "units": [
-        "illumination",
-        "antica",
-        "houkago",
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:風野灯織",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:八宮めぐる",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:月岡恋鐘",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:田中摩美々",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:白瀬咲耶",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:三峰結華",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:幽谷霧子",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:小宮果穂",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:園田智代子",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:西城樹里",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:杜野凛世",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:有栖川夏葉",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:大崎甘奈",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
         "alstroemeria"
       ],
       "type": "common",
@@ -75,7 +280,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:大崎甜花",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20180424-01"
+    },
+    {
+      "id": "commu-20180424-01:桑山千雪",
+      "releaseDate": "2018-04-24",
+      "title": "W.I.N.G.編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20180424-01"
     },
     {
       "id": "commu-20180426-01",
@@ -255,13 +494,218 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/PiCNiC%20BASKET%21"
     },
     {
-      "id": "commu-20190401-01",
+      "id": "commu-20190401-01:櫻木真乃",
       "releaseDate": "2019-04-01",
       "title": "ファン感謝祭編",
       "units": [
-        "illumination",
-        "antica",
-        "houkago",
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:風野灯織",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:八宮めぐる",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:月岡恋鐘",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:田中摩美々",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:白瀬咲耶",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:三峰結華",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:幽谷霧子",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:小宮果穂",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:園田智代子",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:西城樹里",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:杜野凛世",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:有栖川夏葉",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:大崎甘奈",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
         "alstroemeria"
       ],
       "type": "common",
@@ -269,7 +713,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:大崎甜花",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20190401-01"
+    },
+    {
+      "id": "commu-20190401-01:桑山千雪",
+      "releaseDate": "2019-04-01",
+      "title": "ファン感謝祭編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20190401-01"
     },
     {
       "id": "commu-20190401-02",
@@ -283,7 +761,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://gamebiz.jp/news/235493",
-      "notes": ""
+      "notes": "",
+      "member": "芹沢あさひ"
     },
     {
       "id": "commu-20190405-01",
@@ -297,7 +776,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://gamebiz.jp/news/235493",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "黛冬優子"
     },
     {
       "id": "commu-20190409-01",
@@ -311,7 +791,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://gamebiz.jp/news/235493",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "和泉愛依"
     },
     {
       "id": "commu-20190412-01",
@@ -405,7 +886,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E5%8D%81%E4%BA%94%E5%A4%9C%E3%80%8C%E3%81%8A%E3%82%82%E3%81%A1%E3%82%92%E3%81%A4%E3%81%93%E3%81%86%E3%80%8D"
     },
     {
-      "id": "commu-20190910-01",
+      "id": "commu-20190910-01:芹沢あさひ",
       "releaseDate": "2019-09-10",
       "title": "ファン感謝祭編",
       "units": [
@@ -416,7 +897,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "芹沢あさひ",
+      "legacyReadId": "commu-20190910-01"
+    },
+    {
+      "id": "commu-20190910-01:黛冬優子",
+      "releaseDate": "2019-09-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "黛冬優子",
+      "legacyReadId": "commu-20190910-01"
+    },
+    {
+      "id": "commu-20190910-01:和泉愛依",
+      "releaseDate": "2019-09-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "和泉愛依",
+      "legacyReadId": "commu-20190910-01"
     },
     {
       "id": "commu-20190930-01",
@@ -559,7 +1074,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://dengekionline.com/articles/31851/",
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透"
     },
     {
       "id": "commu-20200406-01",
@@ -573,7 +1089,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://dengekionline.com/articles/31851/",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "樋口円香"
     },
     {
       "id": "commu-20200409-01",
@@ -587,7 +1104,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://dengekionline.com/articles/31851/",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "福丸小糸"
     },
     {
       "id": "commu-20200412-01",
@@ -613,7 +1131,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://dengekionline.com/articles/31851/",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "市川雛菜"
     },
     {
       "id": "commu-20200430-01",
@@ -631,11 +1150,58 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC"
     },
     {
-      "id": "commu-20200513-01",
+      "id": "commu-20200513-01:櫻木真乃",
       "releaseDate": "2020-05-13",
       "title": "G.R.A.D.編",
       "units": [
-        "illumination",
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:風野灯織",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:八宮めぐる",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:小宮果穂",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
         "houkago"
       ],
       "type": "common",
@@ -643,7 +1209,73 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:園田智代子",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:西城樹里",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:杜野凛世",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20200513-01"
+    },
+    {
+      "id": "commu-20200513-01:有栖川夏葉",
+      "releaseDate": "2020-05-13",
+      "title": "G.R.A.D.編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20200513-01"
     },
     {
       "id": "commu-20200531-01",
@@ -661,11 +1293,90 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%81%8F%E3%82%82%E3%82%8A%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E9%8A%80%E6%9B%9C%E6%97%A5"
     },
     {
-      "id": "commu-20200610-01",
+      "id": "commu-20200610-01:月岡恋鐘",
       "releaseDate": "2020-06-10",
       "title": "G.R.A.D.編",
       "units": [
-        "antica",
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:田中摩美々",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:白瀬咲耶",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:三峰結華",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:幽谷霧子",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:大崎甘奈",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
         "alstroemeria"
       ],
       "type": "common",
@@ -673,7 +1384,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:大崎甜花",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20200610-01"
+    },
+    {
+      "id": "commu-20200610-01:桑山千雪",
+      "releaseDate": "2020-06-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20200610-01"
     },
     {
       "id": "commu-20200630-01",
@@ -691,7 +1436,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E5%A4%A9%E5%A1%B5"
     },
     {
-      "id": "commu-20200710-01",
+      "id": "commu-20200710-01:芹沢あさひ",
       "releaseDate": "2020-07-10",
       "title": "G.R.A.D.編",
       "units": [
@@ -702,7 +1447,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "芹沢あさひ",
+      "legacyReadId": "commu-20200710-01"
+    },
+    {
+      "id": "commu-20200710-01:黛冬優子",
+      "releaseDate": "2020-07-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "黛冬優子",
+      "legacyReadId": "commu-20200710-01"
+    },
+    {
+      "id": "commu-20200710-01:和泉愛依",
+      "releaseDate": "2020-07-10",
+      "title": "G.R.A.D.編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "和泉愛依",
+      "legacyReadId": "commu-20200710-01"
     },
     {
       "id": "commu-20200731-01",
@@ -771,7 +1550,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E6%B5%81%E3%82%8C%E6%98%9F%E3%81%8C%E6%B6%88%E3%81%88%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC"
     },
     {
-      "id": "commu-20201110-01",
+      "id": "commu-20201110-01:浅倉透",
       "releaseDate": "2020-11-10",
       "title": "ファン感謝祭編",
       "units": [
@@ -782,7 +1561,57 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20201110-01"
+    },
+    {
+      "id": "commu-20201110-01:樋口円香",
+      "releaseDate": "2020-11-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20201110-01"
+    },
+    {
+      "id": "commu-20201110-01:福丸小糸",
+      "releaseDate": "2020-11-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "福丸小糸",
+      "legacyReadId": "commu-20201110-01"
+    },
+    {
+      "id": "commu-20201110-01:市川雛菜",
+      "releaseDate": "2020-11-10",
+      "title": "ファン感謝祭編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "市川雛菜",
+      "legacyReadId": "commu-20201110-01"
     },
     {
       "id": "commu-20201211-01",
@@ -876,7 +1705,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://gameo.jp/imassc/61463",
-      "notes": "アイドル別のプロデュース解禁日。"
+      "notes": "アイドル別のプロデュース解禁日。",
+      "member": "七草にちか"
     },
     {
       "id": "commu-20210408-01",
@@ -890,7 +1720,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": "https://gameo.jp/imassc/61463",
-      "notes": ""
+      "notes": "",
+      "member": "緋田美琴"
     },
     {
       "id": "commu-20210412-01",
@@ -905,7 +1736,7 @@
       "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
-      "id": "commu-20210420-01",
+      "id": "commu-20210420-01:浅倉透",
       "releaseDate": "2021-04-20",
       "title": "G.R.A.D.編",
       "units": [
@@ -916,7 +1747,57 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20210420-01"
+    },
+    {
+      "id": "commu-20210420-01:樋口円香",
+      "releaseDate": "2021-04-20",
+      "title": "G.R.A.D.編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20210420-01"
+    },
+    {
+      "id": "commu-20210420-01:福丸小糸",
+      "releaseDate": "2021-04-20",
+      "title": "G.R.A.D.編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "福丸小糸",
+      "legacyReadId": "commu-20210420-01"
+    },
+    {
+      "id": "commu-20210420-01:市川雛菜",
+      "releaseDate": "2021-04-20",
+      "title": "G.R.A.D.編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "市川雛菜",
+      "legacyReadId": "commu-20210420-01"
     },
     {
       "id": "commu-20210430-01",
@@ -934,7 +1815,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%97%E3%83%AA%E3%83%BC%E3%83%88%EF%BC%81"
     },
     {
-      "id": "commu-20210510-01",
+      "id": "commu-20210510-01:櫻木真乃",
       "releaseDate": "2021-05-10",
       "title": "Landing Point編",
       "units": [
@@ -945,7 +1826,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20210510-01"
+    },
+    {
+      "id": "commu-20210510-01:風野灯織",
+      "releaseDate": "2021-05-10",
+      "title": "Landing Point編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20210510-01"
+    },
+    {
+      "id": "commu-20210510-01:八宮めぐる",
+      "releaseDate": "2021-05-10",
+      "title": "Landing Point編",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20210510-01"
     },
     {
       "id": "commu-20210531-01",
@@ -963,7 +1878,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%AB%E3%83%88%E3%82%BD%E3%83%B3%E3%82%B0"
     },
     {
-      "id": "commu-20210611-01",
+      "id": "commu-20210611-01:月岡恋鐘",
       "releaseDate": "2021-06-11",
       "title": "Landing Point編",
       "units": [
@@ -974,7 +1889,73 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20210611-01"
+    },
+    {
+      "id": "commu-20210611-01:田中摩美々",
+      "releaseDate": "2021-06-11",
+      "title": "Landing Point編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20210611-01"
+    },
+    {
+      "id": "commu-20210611-01:白瀬咲耶",
+      "releaseDate": "2021-06-11",
+      "title": "Landing Point編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20210611-01"
+    },
+    {
+      "id": "commu-20210611-01:三峰結華",
+      "releaseDate": "2021-06-11",
+      "title": "Landing Point編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20210611-01"
+    },
+    {
+      "id": "commu-20210611-01:幽谷霧子",
+      "releaseDate": "2021-06-11",
+      "title": "Landing Point編",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20210611-01"
     },
     {
       "id": "commu-20210630-01",
@@ -992,7 +1973,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/OO-ct.%E3%80%80%E2%94%80%E2%94%80%E3%83%8E%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%A9%E3%83%83%E3%83%88"
     },
     {
-      "id": "commu-20210710-01",
+      "id": "commu-20210710-01:小宮果穂",
       "releaseDate": "2021-07-10",
       "title": "Landing Point編",
       "units": [
@@ -1003,7 +1984,73 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20210710-01"
+    },
+    {
+      "id": "commu-20210710-01:園田智代子",
+      "releaseDate": "2021-07-10",
+      "title": "Landing Point編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20210710-01"
+    },
+    {
+      "id": "commu-20210710-01:西城樹里",
+      "releaseDate": "2021-07-10",
+      "title": "Landing Point編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20210710-01"
+    },
+    {
+      "id": "commu-20210710-01:杜野凛世",
+      "releaseDate": "2021-07-10",
+      "title": "Landing Point編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20210710-01"
+    },
+    {
+      "id": "commu-20210710-01:有栖川夏葉",
+      "releaseDate": "2021-07-10",
+      "title": "Landing Point編",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20210710-01"
     },
     {
       "id": "commu-20210731-01",
@@ -1024,7 +2071,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%82%A2%E3%82%A4%E3%83%A0%E3%83%99%E3%83%AA%E3%83%BC%E3%83%99%E3%83%AA%E3%83%BC%E3%82%BD%E3%83%BC%E3%83%AA%E3%83%BC"
     },
     {
-      "id": "commu-20210810-01",
+      "id": "commu-20210810-01:大崎甘奈",
       "releaseDate": "2021-08-10",
       "title": "Landing Point編",
       "units": [
@@ -1035,7 +2082,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20210810-01"
+    },
+    {
+      "id": "commu-20210810-01:大崎甜花",
+      "releaseDate": "2021-08-10",
+      "title": "Landing Point編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20210810-01"
+    },
+    {
+      "id": "commu-20210810-01:桑山千雪",
+      "releaseDate": "2021-08-10",
+      "title": "Landing Point編",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20210810-01"
     },
     {
       "id": "commu-20210831-01",
@@ -1053,7 +2134,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF%E3%81%AF%E3%81%84%E3%81%A4%E3%82%82%E5%87%A1%E5%BA%B8%E3%81%AA%E9%9F%B3%E3%81%8C%E3%81%99%E3%82%8B"
     },
     {
-      "id": "commu-20210910-01",
+      "id": "commu-20210910-01:芹沢あさひ",
       "releaseDate": "2021-09-10",
       "title": "Landing Point編",
       "units": [
@@ -1064,7 +2145,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "芹沢あさひ",
+      "legacyReadId": "commu-20210910-01"
+    },
+    {
+      "id": "commu-20210910-01:黛冬優子",
+      "releaseDate": "2021-09-10",
+      "title": "Landing Point編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "黛冬優子",
+      "legacyReadId": "commu-20210910-01"
+    },
+    {
+      "id": "commu-20210910-01:和泉愛依",
+      "releaseDate": "2021-09-10",
+      "title": "Landing Point編",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "和泉愛依",
+      "legacyReadId": "commu-20210910-01"
     },
     {
       "id": "commu-20210930-01",
@@ -1103,7 +2218,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/Run%204%20%EF%BC%9F%EF%BC%9F%EF%BC%9F"
     },
     {
-      "id": "commu-20211110-01",
+      "id": "commu-20211110-01:浅倉透",
       "releaseDate": "2021-11-10",
       "title": "Landing Point編",
       "units": [
@@ -1114,10 +2229,60 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20211110-01"
     },
     {
-      "id": "commu-20211130-01",
+      "id": "commu-20211110-01:樋口円香",
+      "releaseDate": "2021-11-10",
+      "title": "Landing Point編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20211110-01"
+    },
+    {
+      "id": "commu-20211110-01:福丸小糸",
+      "releaseDate": "2021-11-10",
+      "title": "Landing Point編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "福丸小糸",
+      "legacyReadId": "commu-20211110-01"
+    },
+    {
+      "id": "commu-20211110-01:市川雛菜",
+      "releaseDate": "2021-11-10",
+      "title": "Landing Point編",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "市川雛菜",
+      "legacyReadId": "commu-20211110-01"
+    },
+    {
+      "id": "commu-20211130-01:七草にちか",
       "releaseDate": "2021-11-30",
       "title": "ファン感謝祭編",
       "units": [
@@ -1128,7 +2293,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "七草にちか",
+      "legacyReadId": "commu-20211130-01"
+    },
+    {
+      "id": "commu-20211130-01:緋田美琴",
+      "releaseDate": "2021-11-30",
+      "title": "ファン感謝祭編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "緋田美琴",
+      "legacyReadId": "commu-20211130-01"
     },
     {
       "id": "commu-20211210-01",
@@ -1296,7 +2479,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "田中摩美々"
     },
     {
       "id": "commu-20220831-01",
@@ -1325,7 +2509,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "風野灯織"
     },
     {
       "id": "commu-20220930-01",
@@ -1354,7 +2539,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "芹沢あさひ"
     },
     {
       "id": "commu-20221031-01",
@@ -1383,10 +2569,11 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "和泉愛依"
     },
     {
-      "id": "commu-20221130-01",
+      "id": "commu-20221130-01:七草にちか",
       "releaseDate": "2022-11-30",
       "title": "G.R.A.D.編",
       "units": [
@@ -1397,7 +2584,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "七草にちか",
+      "legacyReadId": "commu-20221130-01"
+    },
+    {
+      "id": "commu-20221130-01:緋田美琴",
+      "releaseDate": "2022-11-30",
+      "title": "G.R.A.D.編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "緋田美琴",
+      "legacyReadId": "commu-20221130-01"
     },
     {
       "id": "commu-20221209-01",
@@ -1420,7 +2625,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E7%B7%9A%E3%81%9F%E3%81%A1%E3%81%AE12%E6%9C%88"
     },
     {
-      "id": "commu-20221220-01",
+      "id": "commu-20221220-01:大崎甘奈",
       "releaseDate": "2022-12-20",
       "title": "S.T.E.P.編（甘奈・甜花）",
       "units": [
@@ -1431,7 +2636,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20221220-01"
+    },
+    {
+      "id": "commu-20221220-01:大崎甜花",
+      "releaseDate": "2022-12-20",
+      "title": "S.T.E.P.編（甘奈・甜花）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20221220-01"
     },
     {
       "id": "commu-20230101-01",
@@ -1460,7 +2683,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "三峰結華"
     },
     {
       "id": "commu-20230131-01",
@@ -1489,7 +2713,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "桑山千雪"
     },
     {
       "id": "commu-20230228-01",
@@ -1518,7 +2743,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "小宮果穂"
     },
     {
       "id": "commu-20230321-01",
@@ -1562,7 +2788,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "斑鳩ルカ"
     },
     {
       "id": "commu-20230412-01",
@@ -1588,7 +2815,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "月岡恋鐘"
     },
     {
       "id": "commu-20230430-01",
@@ -1617,7 +2845,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "白瀬咲耶"
     },
     {
       "id": "commu-20230531-01",
@@ -1646,7 +2875,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "西城樹里"
     },
     {
       "id": "commu-20230630-01",
@@ -1680,7 +2910,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/Belles%20of%20three.Stray%20match"
     },
     {
-      "id": "commu-20230809-01",
+      "id": "commu-20230809-01:七草にちか",
       "releaseDate": "2023-08-09",
       "title": "Landing Point編",
       "units": [
@@ -1691,7 +2921,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "七草にちか",
+      "legacyReadId": "commu-20230809-01"
+    },
+    {
+      "id": "commu-20230809-01:緋田美琴",
+      "releaseDate": "2023-08-09",
+      "title": "Landing Point編",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "緋田美琴",
+      "legacyReadId": "commu-20230809-01"
     },
     {
       "id": "commu-20230821-01",
@@ -1729,7 +2977,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E5%A5%BD%E3%81%8D%E3%81%AE%E6%BA%80%E3%81%A1%E6%AC%A0%E3%81%91"
     },
     {
-      "id": "commu-20230911-01",
+      "id": "commu-20230911-01:浅倉透",
       "releaseDate": "2023-09-11",
       "title": "S.T.E.P.編（透・円香）",
       "units": [
@@ -1740,7 +2988,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20230911-01"
+    },
+    {
+      "id": "commu-20230911-01:樋口円香",
+      "releaseDate": "2023-09-11",
+      "title": "S.T.E.P.編（透・円香）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20230911-01"
     },
     {
       "id": "commu-20230930-01",
@@ -1769,7 +3035,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "黛冬優子"
     },
     {
       "id": "commu-20231030-01",
@@ -1798,10 +3065,11 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "櫻木真乃"
     },
     {
-      "id": "commu-20231211-01",
+      "id": "commu-20231211-01:鈴木羽那",
       "releaseDate": "2023-12-11",
       "title": "W.I.N.G.編（羽那・はるき）",
       "units": [
@@ -1812,7 +3080,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20231211-01"
+    },
+    {
+      "id": "commu-20231211-01:郁田はるき",
+      "releaseDate": "2023-12-11",
+      "title": "W.I.N.G.編（羽那・はるき）",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20231211-01"
     },
     {
       "id": "commu-20231211-02",
@@ -1859,7 +3145,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "市川雛菜"
     },
     {
       "id": "commu-20240130-01",
@@ -1888,7 +3175,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "福丸小糸"
     },
     {
       "id": "commu-20240228-01",
@@ -1933,7 +3221,7 @@
       "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
-      "id": "commu-20240424-01",
+      "id": "commu-20240424-01:斑鳩ルカ",
       "releaseDate": "2024-04-24",
       "title": "ファン感謝祭編",
       "units": [
@@ -1944,7 +3232,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "斑鳩ルカ",
+      "legacyReadId": "commu-20240424-01"
+    },
+    {
+      "id": "commu-20240424-01:鈴木羽那",
+      "releaseDate": "2024-04-24",
+      "title": "ファン感謝祭編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20240424-01"
+    },
+    {
+      "id": "commu-20240424-01:郁田はるき",
+      "releaseDate": "2024-04-24",
+      "title": "ファン感謝祭編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20240424-01"
     },
     {
       "id": "commu-20240429-01",
@@ -1973,7 +3295,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "杜野凛世"
     },
     {
       "id": "commu-20240530-01",
@@ -2002,7 +3325,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "幽谷霧子"
     },
     {
       "id": "commu-20240629-01",
@@ -2031,7 +3355,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "有栖川夏葉"
     },
     {
       "id": "commu-20240807-01",
@@ -2090,10 +3415,11 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "園田智代子"
     },
     {
-      "id": "commu-20241009-02",
+      "id": "commu-20241009-02:斑鳩ルカ",
       "releaseDate": "2024-10-09",
       "title": "G.R.A.D.編",
       "units": [
@@ -2104,7 +3430,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "斑鳩ルカ",
+      "legacyReadId": "commu-20241009-02"
+    },
+    {
+      "id": "commu-20241009-02:鈴木羽那",
+      "releaseDate": "2024-10-09",
+      "title": "G.R.A.D.編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20241009-02"
+    },
+    {
+      "id": "commu-20241009-02:郁田はるき",
+      "releaseDate": "2024-10-09",
+      "title": "G.R.A.D.編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20241009-02"
     },
     {
       "id": "commu-20241031-01",
@@ -2133,7 +3493,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "八宮めぐる"
     },
     {
       "id": "commu-20241211-01",
@@ -2147,7 +3508,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "七草にちか"
     },
     {
       "id": "commu-20241211-02",
@@ -2197,7 +3559,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "緋田美琴"
     },
     {
       "id": "commu-20250130-01",
@@ -2215,7 +3578,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/En%20Route"
     },
     {
-      "id": "commu-20250207-01",
+      "id": "commu-20250207-01:斑鳩ルカ",
       "releaseDate": "2025-02-07",
       "title": "Landing Point編",
       "units": [
@@ -2226,7 +3589,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "斑鳩ルカ",
+      "legacyReadId": "commu-20250207-01"
+    },
+    {
+      "id": "commu-20250207-01:鈴木羽那",
+      "releaseDate": "2025-02-07",
+      "title": "Landing Point編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20250207-01"
+    },
+    {
+      "id": "commu-20250207-01:郁田はるき",
+      "releaseDate": "2025-02-07",
+      "title": "Landing Point編",
+      "units": [
+        "cometik"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20250207-01"
     },
     {
       "id": "commu-20250228-01",
@@ -2275,7 +3672,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "斑鳩ルカ"
     },
     {
       "id": "commu-20250412-01",
@@ -2305,7 +3703,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/Eyes%20to%20SHHis"
     },
     {
-      "id": "commu-20250509-01",
+      "id": "commu-20250509-01:鈴木羽那",
       "releaseDate": "2025-05-09",
       "title": "S.T.E.P.編（羽那・はるき）",
       "units": [
@@ -2316,7 +3714,25 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20250509-01"
+    },
+    {
+      "id": "commu-20250509-01:郁田はるき",
+      "releaseDate": "2025-05-09",
+      "title": "S.T.E.P.編（羽那・はるき）",
+      "units": [
+        "cometik"
+      ],
+      "type": "step",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20250509-01"
     },
     {
       "id": "commu-20250530-01",
@@ -2334,11 +3750,90 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%82%88%E3%81%A3%E3%81%A4%E3%81%AE%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A"
     },
     {
-      "id": "commu-20250617-01",
+      "id": "commu-20250617-01:月岡恋鐘",
       "releaseDate": "2025-06-17",
       "title": "say “Halo”編（アンティーカ×シーズ）",
       "units": [
-        "antica",
+        "antica"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250617-01:田中摩美々",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "antica"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250617-01:白瀬咲耶",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "antica"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250617-01:三峰結華",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "antica"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250617-01:幽谷霧子",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "antica"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250617-01:七草にちか",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
         "shhis"
       ],
       "type": "joint_common",
@@ -2346,14 +3841,111 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "七草にちか",
+      "legacyReadId": "commu-20250617-01"
     },
     {
-      "id": "commu-20250708-01",
+      "id": "commu-20250617-01:緋田美琴",
+      "releaseDate": "2025-06-17",
+      "title": "say “Halo”編（アンティーカ×シーズ）",
+      "units": [
+        "shhis"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "緋田美琴",
+      "legacyReadId": "commu-20250617-01"
+    },
+    {
+      "id": "commu-20250708-01:小宮果穂",
       "releaseDate": "2025-07-08",
       "title": "say “Halo”編（放クラ×ストレイ）",
       "units": [
-        "houkago",
+        "houkago"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:園田智代子",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "houkago"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:西城樹里",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "houkago"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:杜野凛世",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "houkago"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:有栖川夏葉",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "houkago"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:芹沢あさひ",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
         "straylight"
       ],
       "type": "joint_common",
@@ -2361,14 +3953,95 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "芹沢あさひ",
+      "legacyReadId": "commu-20250708-01"
     },
     {
-      "id": "commu-20250808-01",
+      "id": "commu-20250708-01:黛冬優子",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "straylight"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "黛冬優子",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250708-01:和泉愛依",
+      "releaseDate": "2025-07-08",
+      "title": "say “Halo”編（放クラ×ストレイ）",
+      "units": [
+        "straylight"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "和泉愛依",
+      "legacyReadId": "commu-20250708-01"
+    },
+    {
+      "id": "commu-20250808-01:大崎甘奈",
       "releaseDate": "2025-08-08",
       "title": "say “Halo”編（アルスト×コメティック）",
       "units": [
-        "alstroemeria",
+        "alstroemeria"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20250808-01"
+    },
+    {
+      "id": "commu-20250808-01:大崎甜花",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20250808-01"
+    },
+    {
+      "id": "commu-20250808-01:桑山千雪",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20250808-01"
+    },
+    {
+      "id": "commu-20250808-01:斑鳩ルカ",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
         "cometik"
       ],
       "type": "joint_common",
@@ -2376,14 +4049,95 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "斑鳩ルカ",
+      "legacyReadId": "commu-20250808-01"
     },
     {
-      "id": "commu-20250919-01",
+      "id": "commu-20250808-01:鈴木羽那",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
+        "cometik"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "鈴木羽那",
+      "legacyReadId": "commu-20250808-01"
+    },
+    {
+      "id": "commu-20250808-01:郁田はるき",
+      "releaseDate": "2025-08-08",
+      "title": "say “Halo”編（アルスト×コメティック）",
+      "units": [
+        "cometik"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "郁田はるき",
+      "legacyReadId": "commu-20250808-01"
+    },
+    {
+      "id": "commu-20250919-01:櫻木真乃",
       "releaseDate": "2025-09-19",
       "title": "say “Halo”編（イルミネ×ノクチル）",
       "units": [
-        "illumination",
+        "illumination"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:風野灯織",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "illumination"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:八宮めぐる",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "illumination"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:浅倉透",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
         "noctchill"
       ],
       "type": "joint_common",
@@ -2391,7 +4145,57 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。"
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:樋口円香",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:福丸小糸",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "福丸小糸",
+      "legacyReadId": "commu-20250919-01"
+    },
+    {
+      "id": "commu-20250919-01:市川雛菜",
+      "releaseDate": "2025-09-19",
+      "title": "say “Halo”編（イルミネ×ノクチル）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "joint_common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "育成モードの実装日ではなくシナリオ追加日（暫定）。",
+      "member": "市川雛菜",
+      "legacyReadId": "commu-20250919-01"
     },
     {
       "id": "commu-20251030-01",
@@ -2582,7 +4386,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%81%84%E3%81%A4%E3%81%8B%E9%A2%A8%E3%81%8C%E6%AD%A2%E3%82%80%E3%81%9D%E3%81%AE%E6%97%A5%E3%81%BE%E3%81%A7"
     },
     {
-      "id": "commu-20260828-02",
+      "id": "commu-20260828-02:大崎甘奈",
       "releaseDate": "2026-08-28",
       "title": "283ステージ A.X.E.8.編（モノローグ①）",
       "units": [
@@ -2593,10 +4397,44 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "大崎甘奈",
+      "legacyReadId": "commu-20260828-02"
     },
     {
-      "id": "commu-20260907-01",
+      "id": "commu-20260828-02:大崎甜花",
+      "releaseDate": "2026-08-28",
+      "title": "283ステージ A.X.E.8.編（モノローグ①）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "大崎甜花",
+      "legacyReadId": "commu-20260828-02"
+    },
+    {
+      "id": "commu-20260828-02:桑山千雪",
+      "releaseDate": "2026-08-28",
+      "title": "283ステージ A.X.E.8.編（モノローグ①）",
+      "units": [
+        "alstroemeria"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "桑山千雪",
+      "legacyReadId": "commu-20260828-02"
+    },
+    {
+      "id": "commu-20260907-01:櫻木真乃",
       "releaseDate": "2026-09-07",
       "title": "283ステージ A.X.E.8.編（モノローグ②）",
       "units": [
@@ -2607,7 +4445,41 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "櫻木真乃",
+      "legacyReadId": "commu-20260907-01"
+    },
+    {
+      "id": "commu-20260907-01:風野灯織",
+      "releaseDate": "2026-09-07",
+      "title": "283ステージ A.X.E.8.編（モノローグ②）",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "風野灯織",
+      "legacyReadId": "commu-20260907-01"
+    },
+    {
+      "id": "commu-20260907-01:八宮めぐる",
+      "releaseDate": "2026-09-07",
+      "title": "283ステージ A.X.E.8.編（モノローグ②）",
+      "units": [
+        "illumination"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "八宮めぐる",
+      "legacyReadId": "commu-20260907-01"
     },
     {
       "id": "commu-20260929-01",
@@ -2625,7 +4497,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E3%82%82%E3%81%97%E3%82%82%E3%80%81%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AB%E3%81%98%E3%82%83%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%89"
     },
     {
-      "id": "commu-20260929-02",
+      "id": "commu-20260929-02:小宮果穂",
       "releaseDate": "2026-09-29",
       "title": "283ステージ A.X.E.8.編（モノローグ③）",
       "units": [
@@ -2636,7 +4508,73 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "小宮果穂",
+      "legacyReadId": "commu-20260929-02"
+    },
+    {
+      "id": "commu-20260929-02:園田智代子",
+      "releaseDate": "2026-09-29",
+      "title": "283ステージ A.X.E.8.編（モノローグ③）",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "園田智代子",
+      "legacyReadId": "commu-20260929-02"
+    },
+    {
+      "id": "commu-20260929-02:西城樹里",
+      "releaseDate": "2026-09-29",
+      "title": "283ステージ A.X.E.8.編（モノローグ③）",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "西城樹里",
+      "legacyReadId": "commu-20260929-02"
+    },
+    {
+      "id": "commu-20260929-02:杜野凛世",
+      "releaseDate": "2026-09-29",
+      "title": "283ステージ A.X.E.8.編（モノローグ③）",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "杜野凛世",
+      "legacyReadId": "commu-20260929-02"
+    },
+    {
+      "id": "commu-20260929-02:有栖川夏葉",
+      "releaseDate": "2026-09-29",
+      "title": "283ステージ A.X.E.8.編（モノローグ③）",
+      "units": [
+        "houkago"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "有栖川夏葉",
+      "legacyReadId": "commu-20260929-02"
     },
     {
       "id": "commu-20261030-01",
@@ -2654,7 +4592,7 @@
       "wikiUrl": "https://wikiwiki.jp/shinycolors/%E6%9E%9C%E3%81%A6%E3%81%AB%E3%81%B5%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%AA%E3%82%89"
     },
     {
-      "id": "commu-20261030-02",
+      "id": "commu-20261030-02:浅倉透",
       "releaseDate": "2026-10-30",
       "title": "283ステージ A.X.E.8.編（モノローグ④）",
       "units": [
@@ -2665,10 +4603,60 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "浅倉透",
+      "legacyReadId": "commu-20261030-02"
     },
     {
-      "id": "commu-20261127-01",
+      "id": "commu-20261030-02:樋口円香",
+      "releaseDate": "2026-10-30",
+      "title": "283ステージ A.X.E.8.編（モノローグ④）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "樋口円香",
+      "legacyReadId": "commu-20261030-02"
+    },
+    {
+      "id": "commu-20261030-02:福丸小糸",
+      "releaseDate": "2026-10-30",
+      "title": "283ステージ A.X.E.8.編（モノローグ④）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "福丸小糸",
+      "legacyReadId": "commu-20261030-02"
+    },
+    {
+      "id": "commu-20261030-02:市川雛菜",
+      "releaseDate": "2026-10-30",
+      "title": "283ステージ A.X.E.8.編（モノローグ④）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "市川雛菜",
+      "legacyReadId": "commu-20261030-02"
+    },
+    {
+      "id": "commu-20261127-01:月岡恋鐘",
       "releaseDate": "2026-11-27",
       "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
       "units": [
@@ -2679,7 +4667,73 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "member": "月岡恋鐘",
+      "legacyReadId": "commu-20261127-01"
+    },
+    {
+      "id": "commu-20261127-01:田中摩美々",
+      "releaseDate": "2026-11-27",
+      "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "田中摩美々",
+      "legacyReadId": "commu-20261127-01"
+    },
+    {
+      "id": "commu-20261127-01:白瀬咲耶",
+      "releaseDate": "2026-11-27",
+      "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "白瀬咲耶",
+      "legacyReadId": "commu-20261127-01"
+    },
+    {
+      "id": "commu-20261127-01:三峰結華",
+      "releaseDate": "2026-11-27",
+      "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "三峰結華",
+      "legacyReadId": "commu-20261127-01"
+    },
+    {
+      "id": "commu-20261127-01:幽谷霧子",
+      "releaseDate": "2026-11-27",
+      "title": "283ステージ A.X.E.8.編（モノローグ⑤）",
+      "units": [
+        "antica"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": null,
+      "notes": "",
+      "member": "幽谷霧子",
+      "legacyReadId": "commu-20261127-01"
     }
   ]
 }
