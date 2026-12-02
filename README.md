@@ -1,6 +1,6 @@
 # シャニマス コミュ年表
 
-enza版『アイドルマスター シャイニーカラーズ』のイベント・共通コミュの初回実装日を比較する非公式ファンツール。外部ライブラリ、APIキー不要。
+enza版『アイドルマスター シャイニーカラーズ』のイベント・共通コミュの実装日を比較する非公式ファンツール。
 
 ## GitHub Pagesで公開
 
@@ -26,46 +26,7 @@ enza版『アイドルマスター シャイニーカラーズ』のイベント
 - 日付はスマホで月/日、年は見出しに表示。詳細は年月日を表示。年表・一覧切替は年表セクション上部に固定。
 - 入力欄は16px、タップ領域の拡大、セーフエリア対応。
 
-## ファイル
-
-`index.html`（画面）、`style.css`（デザイン）、`app.js`（描画・絞り込み・詳細・既読管理）、`commu.json`（データ）、`README.md`（この説明）、`.nojekyll`（静的ファイルとして公開）。
-
-## データについて（重要）
-
-初期データは前回のチャットで作成した暫定年表160件（2018年4月～2026年11月）。全件を公式Xと照合したものではなく、網羅性・参加ユニットの完全性は保証しない。公式X開催予告の掲載ページで本文と開始日・投稿URLを確認できた13件を `archived_announcement` とした。それ以外の147件は `pending`。以前のチャットで示した集計のうち、個別根拠を今回確保できなかった項目も未照合とした。元のX投稿への直接アクセスは制限されていた。公式告知は日付の根拠であり、参加ユニットすべての照合を意味しない。公開前に再確認することを推奨。
-
-「ロード・トゥ・ハッピーホリデー！」は2023-12-11に修正済み。結成前の斑鳩ルカに関する分類などは暫定。個人カードコミュ・復刻・通常の季節ミニコミュは対象外。ゲームのシナリオ本文・画像は収録しない。
-
-## データを更新する
-
-`commu.json` の `commus` 配列に1件追加する。既読情報のため `id` は一度設定したら変更しない。同日複数件は末尾の番号で区別する。`updatedAt` と `coverageThrough` も必要に応じて更新。例（追加用テンプレート）：
-
-```json
-{
-  "id": "commu-20270101-01",
-  "releaseDate": "2027-01-01",
-  "title": "（実際のコミュ名）",
-  "units": ["noctchill"],
-  "type": "unit_event",
-  "verification": "pending",
-  "officialUrl": null,
-  "announcementDate": null,
-  "evidenceUrl": null,
-  "notes": ""
-}
-```
-
-`type`: `unit_event`（単独イベント）、`cross_event`（越境イベント）、`common`（共通）、`step`（S.T.E.P.）、`joint_common`（合同共通）、`halloween`、`collab`、`special`。
-
-`verification`: `pending`（未照合）、`archived_announcement`（公式X告知の掲載ページで確認）、`official_announcement`（公式開催予告を直接確認）、`official_release`（公式実装当日告知を直接確認）。予告日と実装日は区別する。`officialUrl` に公式投稿URL、`evidenceUrl` に照合資料URLを記録。検索URLを出典として記録しない。
-
-ユニットIDは `units` 配列を参照。分類未確定の特別コミュは `units: []` とする。未選択の越境を表示するには「不参加の越境も表示」をオンにする。
-
 ## 参考・権利
 
 - 公式X: https://x.com/imassc_official
-- シャニマス攻略Wiki: https://wikiwiki.jp/shinycolors/コミュ実装順
-- 公式告知掲載ページ: https://brilliant.avalon-studio.work/info/event2020.html
-- ロード・トゥ・ハッピーホリデー！告知掲載ページ: https://gameo.jp/imassc/124111
-
-本ツールは非公式。作品に関する権利は各権利者に帰属。参考資料の解説や画像は転載していない。出典へのリンクは照合・検証のために掲載する。
+- シャニマス攻略Wiki: https://wikiwiki.j
