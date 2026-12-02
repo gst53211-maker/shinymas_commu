@@ -51,6 +51,12 @@
       "name": "コメティック",
       "short": "コメティック",
       "color": "#747985"
+    },
+    {
+      "id": "other",
+      "name": "その他",
+      "short": "その他",
+      "color": "#777d89"
     }
   ],
   "commus": [
@@ -257,7 +263,7 @@
     {
       "id": "commu-20190401-02",
       "releaseDate": "2019-04-01",
-      "title": "W.I.N.G.編",
+      "title": "W.I.N.G.編（あさひ）",
       "units": [
         "straylight"
       ],
@@ -265,8 +271,48 @@
       "verification": "pending",
       "officialUrl": null,
       "announcementDate": null,
-      "evidenceUrl": null,
+      "evidenceUrl": "https://gamebiz.jp/news/235493",
       "notes": ""
+    },
+    {
+      "id": "commu-20190405-01",
+      "releaseDate": "2019-04-05",
+      "title": "W.I.N.G.編（冬優子）",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://gamebiz.jp/news/235493",
+      "notes": "アイドル別のプロデュース解禁日。"
+    },
+    {
+      "id": "commu-20190409-01",
+      "releaseDate": "2019-04-09",
+      "title": "W.I.N.G.編（愛依）",
+      "units": [
+        "straylight"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://gamebiz.jp/news/235493",
+      "notes": "アイドル別のプロデュース解禁日。"
+    },
+    {
+      "id": "commu-20190412-01",
+      "releaseDate": "2019-04-12",
+      "title": "シャイニーの日 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://idolmaster.jp/blog/?p=60174",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
       "id": "commu-20190429-01",
@@ -375,13 +421,16 @@
       "id": "commu-20191024-01",
       "releaseDate": "2019-10-24",
       "title": "283プロダクションー某月某日、面談ー",
-      "units": [],
+      "units": [
+        "other"
+      ],
       "type": "special",
       "verification": "pending",
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": "関連ユニット未分類。"
+      "notes": "",
+      "member": "天井努"
     },
     {
       "id": "commu-20191031-01",
@@ -478,7 +527,7 @@
     {
       "id": "commu-20200403-01",
       "releaseDate": "2020-04-03",
-      "title": "W.I.N.G.編",
+      "title": "W.I.N.G.編（透）",
       "units": [
         "noctchill"
       ],
@@ -486,8 +535,62 @@
       "verification": "pending",
       "officialUrl": null,
       "announcementDate": null,
-      "evidenceUrl": null,
+      "evidenceUrl": "https://dengekionline.com/articles/31851/",
       "notes": ""
+    },
+    {
+      "id": "commu-20200406-01",
+      "releaseDate": "2020-04-06",
+      "title": "W.I.N.G.編（円香）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://dengekionline.com/articles/31851/",
+      "notes": "アイドル別のプロデュース解禁日。"
+    },
+    {
+      "id": "commu-20200409-01",
+      "releaseDate": "2020-04-09",
+      "title": "W.I.N.G.編（小糸）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://dengekionline.com/articles/31851/",
+      "notes": "アイドル別のプロデュース解禁日。"
+    },
+    {
+      "id": "commu-20200412-01",
+      "releaseDate": "2020-04-12",
+      "title": "シャイニーの日 2020 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/コミュ実装順",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
+    },
+    {
+      "id": "commu-20200412-02",
+      "releaseDate": "2020-04-12",
+      "title": "W.I.N.G.編（雛菜）",
+      "units": [
+        "noctchill"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://dengekionline.com/articles/31851/",
+      "notes": "アイドル別のプロデュース解禁日。"
     },
     {
       "id": "commu-20200430-01",
@@ -727,9 +830,9 @@
       "notes": ""
     },
     {
-      "id": "commu-20210408-01",
-      "releaseDate": "2021-04-08",
-      "title": "W.I.N.G.編",
+      "id": "commu-20210405-01",
+      "releaseDate": "2021-04-05",
+      "title": "W.I.N.G.編（にちか）",
       "units": [
         "shhis"
       ],
@@ -737,8 +840,34 @@
       "verification": "pending",
       "officialUrl": null,
       "announcementDate": null,
-      "evidenceUrl": null,
+      "evidenceUrl": "https://gameo.jp/imassc/61463",
+      "notes": "アイドル別のプロデュース解禁日。"
+    },
+    {
+      "id": "commu-20210408-01",
+      "releaseDate": "2021-04-08",
+      "title": "W.I.N.G.編（美琴）",
+      "units": [
+        "shhis"
+      ],
+      "type": "common",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://gameo.jp/imassc/61463",
       "notes": ""
+    },
+    {
+      "id": "commu-20210412-01",
+      "releaseDate": "2021-04-12",
+      "title": "シャイニーの日 2021 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/コミュ実装順",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
       "id": "commu-20210420-01",
@@ -846,13 +975,13 @@
         "illumination",
         "antica",
         "houkago",
-        "shhis"
+        "noctchill"
       ],
       "type": "cross_event",
       "verification": "pending",
       "officialUrl": null,
       "announcementDate": null,
-      "evidenceUrl": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/コミュ実装順",
       "notes": ""
     },
     {
@@ -1032,6 +1161,18 @@
       "announcementDate": null,
       "evidenceUrl": null,
       "notes": ""
+    },
+    {
+      "id": "commu-20220412-01",
+      "releaseDate": "2022-04-12",
+      "title": "シャイニーの日 2022 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/コミュ実装順",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
       "id": "commu-20220430-01",
@@ -1365,6 +1506,18 @@
       "notes": ""
     },
     {
+      "id": "commu-20230412-01",
+      "releaseDate": "2023-04-12",
+      "title": "シャイニーの日 2023 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/コミュ実装順",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
+    },
+    {
       "id": "commu-20230421-01",
       "releaseDate": "2023-04-21",
       "title": "S.T.E.P.編（恋鐘）",
@@ -1460,7 +1613,8 @@
       "officialUrl": null,
       "announcementDate": null,
       "evidenceUrl": null,
-      "notes": ""
+      "notes": "",
+      "crossColumn": true
     },
     {
       "id": "commu-20230809-01",
@@ -1693,6 +1847,18 @@
       "announcementDate": null,
       "evidenceUrl": null,
       "notes": ""
+    },
+    {
+      "id": "commu-20240412-01",
+      "releaseDate": "2024-04-12",
+      "title": "シャイニーの日 2024 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/イベント情報/開催情報log02",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
       "id": "commu-20240424-01",
@@ -2028,6 +2194,18 @@
       "notes": ""
     },
     {
+      "id": "commu-20250412-01",
+      "releaseDate": "2025-04-12",
+      "title": "シャイニーの日 2025 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://wikiwiki.jp/shinycolors/イベント情報/開催情報log02",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
+    },
+    {
       "id": "commu-20250429-01",
       "releaseDate": "2025-04-29",
       "title": "Eyes to SHHis",
@@ -2218,6 +2396,18 @@
       "announcementDate": null,
       "evidenceUrl": null,
       "notes": ""
+    },
+    {
+      "id": "commu-20260412-01",
+      "releaseDate": "2026-04-12",
+      "title": "シャイニーの日 2026 特別コミュ",
+      "units": [],
+      "type": "special",
+      "verification": "pending",
+      "officialUrl": null,
+      "announcementDate": null,
+      "evidenceUrl": "https://gameo.jp/imassc/161039",
+      "notes": "412の日の特別コミュ。特定のユニットに限定せず「越境・特別」列に表示。"
     },
     {
       "id": "commu-20260429-01",
