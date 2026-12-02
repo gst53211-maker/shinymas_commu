@@ -1,182 +1,30 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta
-      name="description"
-      content="シャニマスのイベント・共通コミュを実装日順に比較する非公式年表。"
-    />
-    <title>シャニマス コミュ年表</title>
-    <link rel="stylesheet" href="style.css?v=0.15" />
-    <script src="app.js?v=0.15" defer></script>
-  </head>
-  <body>
-    <header class="hero">
-      <div class="wrap hero-inner">
-        <div>
-          <div class="eyebrow">SHINY COLORS / STORY TIMELINE</div>
-          <h1>シャニマス コミュ年表</h1>
-          <p>ユニットの物語を、同じ時間軸で。</p>
-        </div>
-        <button id="theme" class="subtle" type="button" aria-label="配色切替">
-          配色：自動
-        </button>
-      </div>
-    </header>
-    <main class="wrap">
-      <section class="panel" aria-label="表示条件">
-        <div class="section-head">
-          <h2>ユニットを選択</h2>
-          <div class="actions">
-            <button id="all" type="button">全選択</button
-            ><button id="none" type="button">解除</button>
-          </div>
-        </div>
-        <div id="units" class="units"></div>
-        <div id="members" aria-label="メンバー選択"></div>
-        <div id="card-controls" hidden>
-          <p id="card-status" class="muted" role="status"></p>
-          <details id="card-options">
-            <summary>カードの絞り込み</summary>
-            <div class="card-filters">
-              <label
-                >カード種別<select id="cardType">
-                  <option value="all">P・S両方</option>
-                  <option value="p_card">Pカード</option>
-                  <option value="s_card">Sカード</option>
-                </select></label
-              ><label
-                >レアリティ<select id="rarity">
-                  <option value="all">すべて</option>
-                  <option>UR</option>
-                  <option>SSR</option>
-                  <option>SR</option>
-                  <option>R</option>
-                  <option>N</option>
-                </select></label
-              ><label
-                >カテゴリ<select id="cardCategory">
-                  <option value="all">すべて</option>
-                </select></label
-              ><label
-                ><input type="checkbox" id="unitStories" checked />
-                ユニットコミュも表示</label
-              >
-            </div>
-          </details>
-        </div>
-        <div class="quick-controls">
-          <label class="quick-year"
-            >実装年<select id="year">
-              <option value="all">全期間</option>
-            </select></label
-          ><label class="quick-cross"
-            ><input id="cross" type="checkbox" checked /> 越境列</label
-          >
-        </div>
-        <details id="advanced" class="advanced" open>
-          <summary>
-            <span>検索・詳細フィルター</span
-            ><span id="filter-status" class="muted"></span>
-          </summary>
-          <div class="filters">
-            <label class="search"
-              >コミュ名・ユニット検索<input
-                type="search"
-                id="query"
-                placeholder="例：天塵、G.R.A.D.、ノクチル" /></label
-            ><label
-              >既読状態<select id="readFilter">
-                <option value="all">すべて</option>
-                <option value="unread">未読のみ</option>
-                <option value="read">既読のみ</option>
-              </select></label
-            >
-          </div>
-          <div class="toggles">
-            <label
-              ><input id="allCross" type="checkbox" /> 不参加の越境も表示</label
-            ><label
-              ><input id="common" type="checkbox" checked /> 共通コミュ</label
-            ><label
-              ><input id="extra" type="checkbox" checked />
-              特別・コラボ等</label
-            >
-          </div>
-        </details>
-      </section>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="シャニマスのイベント・共通コミュを実装日順に比較する非公式年表。">
+<title>シャニマス コミュ年表</title><link rel="stylesheet" href="style.css?v=0.18"><script src="app.js?v=0.18" defer></script>
+</head>
+<body>
+<header class="hero"><div class="wrap hero-inner"><div><div class="eyebrow">SHINY COLORS / STORY TIMELINE</div><h1>シャニマス コミュ年表</h1><p>ユニットの物語を、同じ時間軸で。</p></div><button id="theme" class="subtle" type="button" aria-label="配色切替">配色：自動</button></div></header>
+<main class="wrap">
+<section class="panel" aria-label="表示条件">
+<div class="section-head"><h2>ユニットを選択</h2><div class="actions"><button id="all" type="button">全選択</button><button id="none" type="button">解除</button></div></div>
+<div id="units" class="units"></div>
+<div id="members" aria-label="メンバー選択"></div>
+<div id="card-controls" hidden><p id="card-status" class="muted" role="status"></p><details id="card-options"><summary>カードの絞り込み</summary><div class="card-filters"><div class="card-filter-group"><span id="card-type-label" class="card-filter-label">種類（P/S）</span><div id="cardType" class="card-filter-buttons" role="group" aria-labelledby="card-type-label"></div></div><div class="card-filter-group"><span id="card-rarity-label" class="card-filter-label">レアリティ</span><div id="rarity" class="card-filter-buttons" role="group" aria-labelledby="card-rarity-label"></div></div><div class="card-filter-group"><span id="card-category-label" class="card-filter-label">ガシャカテゴリ</span><div id="cardCategory" class="card-filter-buttons" role="group" aria-labelledby="card-category-label"></div></div><label><input type="checkbox" id="unitStories" checked> ユニットコミュも表示</label></div></details></div>
+<div class="quick-controls"><label class="quick-year">実装年<select id="year"><option value="all">全期間</option></select></label><label class="quick-cross"><input id="cross" type="checkbox" checked> 越境列</label></div>
+<details id="advanced" class="advanced" open><summary><span>検索・詳細フィルター</span><span id="filter-status" class="muted"></span></summary><div class="filters"><label class="search">コミュ名・ユニット検索<input type="search" id="query" placeholder="例：天塵、G.R.A.D.、ノクチル"></label><label>既読状態<select id="readFilter"><option value="all">すべて</option><option value="unread">未読のみ</option><option value="read">既読のみ</option></select></label></div>
+<div class="toggles"><label><input id="allCross" type="checkbox"> 不参加の越境も表示</label><label><input id="common" type="checkbox" checked> 共通コミュ</label><label><input id="extra" type="checkbox" checked> 特別・コラボ等</label></div></details>
+</section>
 
-      <section class="timeline-section" aria-label="コミュ年表">
-        <div class="toolbar">
-          <div>
-            <h2>実装順タイムライン</h2>
-            <p id="count" role="status" aria-live="polite">読み込み中…</p>
-          </div>
-          <div class="actions">
-            <div class="switch" role="group" aria-label="表示形式">
-              <button id="timeline" aria-pressed="true">年表</button
-              ><button id="list" aria-pressed="false">一覧</button>
-            </div>
-            <button id="share" type="button">URL共有</button>
-          </div>
-        </div>
-        <p class="hint" id="hint">
-          横にスクロールして比較できます。日付・ユニット見出しは固定されます。
-        </p>
-        <p class="hint">
-          表示条件と既読状態はこのブラウザに自動保存されます。別端末には同期されません。
-        </p>
-        <div
-          id="results"
-          class="results"
-          tabindex="0"
-          aria-label="コミュ実装順"
-        ></div>
-      </section>
-      <footer>
-        <div id="data-info"></div>
-        <p>
-          非公式のファン制作ツール。ゲーム内画像・シナリオ本文は使用していません。
-        </p>
-        <p>
-          参考：
-          <a
-            href="https://x.com/imassc_official"
-            target="_blank"
-            rel="noopener noreferrer"
-            >公式X</a
-          >
-          ／
-          <a
-            href="https://wikiwiki.jp/shinycolors/コミュ実装順"
-            target="_blank"
-            rel="noopener noreferrer"
-            >シャニマス攻略Wiki</a
-          >
-          ／
-          <a
-            href="https://brilliant.avalon-studio.work/info/event2020.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            >BRILLI@NT</a
-          >。各コミュの出典は詳細画面へ。
-        </p>
-        <p>作品の権利は各権利者に帰属します。</p>
-      </footer>
-    </main>
-    <dialog id="detail">
-      <div class="dialog-head">
-        <span id="detail-date" class="muted"></span
-        ><button id="close" aria-label="詳細を閉じる">閉じる</button>
-      </div>
-      <h2 id="detail-title"></h2>
-      <div id="detail-body"></div>
-      <button id="read-toggle" class="primary" type="button"></button>
-    </dialog>
-    <div id="toast" role="status" aria-live="polite"></div>
-  </body>
-</html>
+<section class="timeline-section" aria-label="コミュ年表"><div class="toolbar"><div><h2>実装順タイムライン</h2><p id="count" role="status" aria-live="polite">読み込み中…</p></div><div class="actions"><div class="switch" role="group" aria-label="表示形式"><button id="timeline" aria-pressed="true">年表</button><button id="list" aria-pressed="false">一覧</button></div><button id="share" type="button">URL共有</button></div></div>
+<p class="hint" id="hint">横にスクロールして比較できます。日付・ユニット見出しは固定されます。</p>
+<p class="hint">表示条件と既読状態はこのブラウザに自動保存されます。別端末には同期されません。</p>
+<div id="results" class="results" tabindex="0" aria-label="コミュ実装順"></div>
+</section>
+<footer><div id="data-info"></div><p>非公式のファン制作ツール。ゲーム内画像・シナリオ本文は使用していません。</p><p>参考：<a href="https://wikiwiki.jp/shinycolors/コミュ実装順" target="_blank" rel="noopener noreferrer">シャニマス攻略Wiki</a> ／ <a href="https://x.com/imassc_official" target="_blank" rel="noopener noreferrer">公式X</a> ／ <a href="https://brilliant.avalon-studio.work/info/event2020.html" target="_blank" rel="noopener noreferrer">BRILLI@NT</a>。各コミュの出典は詳細画面へ。</p><p>作品の権利は各権利者に帰属します。</p></footer>
+</main>
+<dialog id="detail"><div class="dialog-head"><span id="detail-date" class="muted"></span><button id="close" aria-label="詳細を閉じる">閉じる</button></div><h2 id="detail-title"></h2><div id="detail-body"></div><button id="read-toggle" class="primary" type="button"></button></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
